@@ -1,53 +1,55 @@
 # Replace Default Navigation Bar with Syncfusion Blazor Sidebar
 
-**Repository Description**  
-This repository contains a Blazor sample that demonstrates how to replace the default navigation menu in a Blazor application with the Syncfusion Blazor Sidebar component.
-
 This sample explains how to integrate the Syncfusion Blazor Sidebar component to create a modern, responsive navigation experience in place of the default Blazor navigation bar.
 
-## Project Overview
-The purpose of this project is to help developers understand how to use the Syncfusion Blazor Sidebar component for application navigation. It shows how the Sidebar can be used as a flexible and customizable alternative to the built‑in Blazor navigation menu.
+## Overview
+
+The purpose of this project is to help developers understand how to use the Syncfusion [Blazor Sidebar](https://www.syncfusion.com/blazor-components/blazor-sidebar) component for application navigation. It shows how the Sidebar can be used as a flexible and customizable alternative to the built‑in Blazor navigation menu.
 
 ## Features
-- Integration of Syncfusion Blazor Sidebar component  
-- Replacement of the default Blazor navigation menu  
-- Responsive and collapsible sidebar layout  
-- Clean and customizable navigation structure  
 
-## Examples
-- Live demo:  
-  https://blazor.syncfusion.com/demos/sidebar/default-functionalities?theme=bootstrap4
+- **Sidebar Navigation Integration** - Replaces the default Blazor navigation menu with the Blazor Sidebar component.
+- **Collapsible Navigation Panel** - Provides expandable and collapsible navigation for improved screen space utilization.
+- **Responsive Layout Support** - Adapts the navigation experience across desktop, tablet, and mobile devices.
+- **Custom Navigation Menu** - Demonstrates how to build a customized navigation structure within the Sidebar.
+- **Toggle Functionality** - Enables users to show or hide the navigation panel dynamically.
+- **Seamless Page Navigation** - Integrates Sidebar menu items with Blazor routing for smooth navigation between pages.
+- **Modern Application Layout** - Enhances the visual appearance of the application with a contemporary sidebar-based design.
+- **Sidebar Integration** - Showcases the configuration and usage of the Blazor Sidebar component in a Blazor application.
+- **Improved User Experience** - Offers quick access to application pages through an intuitive navigation interface.
+- **Customizable Navigation Structure** - Provides a foundation for extending and organizing application menus based on business requirements.
 
 ## Prerequisites
-- Visual Studio 2022
-- .NET 10.0 SDK
 
-## Installation and Running the Project
-1. Check out or clone this project to a local directory.
-2. Open the solution file using Visual Studio 2022.
-3. Restore the NuGet packages by rebuilding the solution.
-4. Build and run the project to view the Sidebar‑based navigation.
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Usage
-Run the application and observe how the default navigation bar is replaced by the Syncfusion Blazor Sidebar. Customize the Sidebar configuration to adjust layout, responsiveness, or navigation items.
+## How to run the project
 
-## Documentation
-- General Syncfusion documentation:  
-  https://help.syncfusion.com/
-- Blazor Introduction:  
-  https://blazor.syncfusion.com/documentation/introduction
-- Blazor Sidebar Getting Started:  
-  https://blazor.syncfusion.com/documentation/sidebar/getting-started
+**Visual Studio 2026**:
 
-## Additional Resources
-- Blog reference:  
-  https://www.syncfusion.com/blogs/post/replace-default-navigation-with-syncfusion-blazor-sidebar.aspx
+* Checkout this project to a location in your disk.
+* Open the project (`SidebarDockNavigation.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-## Troubleshooting
-- Ensure the correct .NET SDK and Visual Studio version are installed.
-- Rebuild the solution if NuGet packages fail to restore.
-- Check browser developer tools for runtime or rendering errors.
-- Verify Sidebar configuration if navigation does not appear as expected.
+**Visual Studio Code**:
 
-## Support
-For detailed API references, advanced configuration options, and additional examples, refer to the Syncfusion Blazor documentation links provided above.
+* Checkout this project to a location in your disk.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Navigate to the repository root.
+
+```bash
+cd blazor-sidebar-replace-default-navigation
+dotnet restore
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## References
+
+**Documentation**: https://blazor.syncfusion.com/documentation/sidebar/getting-started
+**Online example**: https://blazor.syncfusion.com/demos/sidebar/default-functionalities?theme=fluent2
+**Blog reference**: https://www.syncfusion.com/blogs/post/replace-default-navigation-with-syncfusion-blazor-sidebar

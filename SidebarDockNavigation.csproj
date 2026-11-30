@@ -8,8 +8,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Syncfusion.Blazor.Navigations" Version="35.1.41" />
-    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.1.41" />
+    <PackageReference Include="Syncfusion.Blazor.Navigations" Version="35.2.13" />
+    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.2.13" />
   </ItemGroup>
 
 </Project>
