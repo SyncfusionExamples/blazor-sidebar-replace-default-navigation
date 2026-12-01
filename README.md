@@ -55,6 +55,6 @@ Open the URL displayed in the terminal after the application starts.
 
 ## References
 
-**Documentation**: https://blazor.syncfusion.com/documentation/sidebar/getting-started
-**Online example**: https://blazor.syncfusion.com/demos/sidebar/default-functionalities?theme=fluent2
-**Blog reference**: https://www.syncfusion.com/blogs/post/replace-default-navigation-with-syncfusion-blazor-sidebar
+* **Documentation**: https://blazor.syncfusion.com/documentation/sidebar/getting-started
+* **Online example**: https://blazor.syncfusion.com/demos/sidebar/default-functionalities?theme=fluent2
+* **Blog reference**: https://www.syncfusion.com/blogs/post/replace-default-navigation-with-syncfusion-blazor-sidebar
