@@ -1,70 +1,60 @@
-# Replace Default Navigation with Syncfusion Blazor Sidebar
+# Replace Default Navigation Bar with Syncfusion Blazor Sidebar
+
+This sample explains how to integrate the Syncfusion Blazor Sidebar component to create a modern, responsive navigation experience in place of the default Blazor navigation bar.
 
 ## Overview
 
-This sample demonstrates how to replace the default Blazor navigation menu with the Syncfusion [Blazor Sidebar](https://www.syncfusion.com/blazor-components/blazor-sidebar) component. The application uses a Sidebar based layout to provide a responsive and customizable navigation experience within a Blazor Server application.
+The purpose of this project is to help developers understand how to use the Syncfusion [Blazor Sidebar](https://www.syncfusion.com/blazor-components/blazor-sidebar) component for application navigation. It shows how the Sidebar can be used as a flexible and customizable alternative to the built‑in Blazor navigation menu.
 
-The implementation shows how the built-in Blazor navigation menu can be replaced with a Sidebar component that supports collapsible navigation and a modern application layout. It serves as a practical reference for developers who want to introduce Sidebar based navigation patterns into Blazor applications.
+## Features
 
-## Key Features
-
-- Uses the Syncfusion Blazor Sidebar component to replace the default Blazor navigation menu.
-- Integrates `SfSidebar` into the application layout to provide a custom navigation experience.
-- Supports collapsible Sidebar navigation for improved screen space utilization.
-- Demonstrates Sidebar-based navigation within a Blazor Server application.
-- Configures Syncfusion Blazor components through `builder.Services.AddSyncfusionBlazor()` in `Program.cs`.
-- Uses Blazor routing together with Sidebar navigation to switch between application views.
-- Provides a responsive navigation layout that adapts to different screen sizes.
-- Shows how custom navigation content can be hosted inside the Sidebar component instead of the default `NavMenu`.
+- **Sidebar Navigation Integration** - Replaces the default Blazor navigation menu with the Blazor Sidebar component.
+- **Collapsible Navigation Panel** - Provides expandable and collapsible navigation for improved screen space utilization.
+- **Responsive Layout Support** - Adapts the navigation experience across desktop, tablet, and mobile devices.
+- **Custom Navigation Menu** - Demonstrates how to build a customized navigation structure within the Sidebar.
+- **Toggle Functionality** - Enables users to show or hide the navigation panel dynamically.
+- **Seamless Page Navigation** - Integrates Sidebar menu items with Blazor routing for smooth navigation between pages.
+- **Modern Application Layout** - Enhances the visual appearance of the application with a contemporary sidebar-based design.
+- **Sidebar Integration** - Showcases the configuration and usage of the Blazor Sidebar component in a Blazor application.
+- **Improved User Experience** - Offers quick access to application pages through an intuitive navigation interface.
+- **Customizable Navigation Structure** - Provides a foundation for extending and organizing application menus based on business requirements.
 
 ## Prerequisites
 
-- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
-- [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet) compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download the repository.
-2. Open the `SidebarDockNavigation.sln` solution file.
-3. Restore the NuGet packages.
-4. Set the startup project to `SidebarDockNavigation`.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`SidebarDockNavigation.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the `SidebarDockNavigation` project directory:
-
-```bash
-cd SidebarDockNavigation
-```
-
-4. Restore project dependencies:
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `SidebarDockNavigation.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
 ```
 
-5. Run the application:
+* Run the application:
 
 ```bash
 dotnet run
 ```
 
-6. Open the local application URL displayed in the terminal after the application starts.
+Open the URL displayed in the terminal after the application starts.
 
-## Support and Feedback
+## References
 
-- For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
-- To report an issue specific to this sample, open a GitHub issue in this repository.
-- For implementation details, see the [relevant official Syncfusion documentation](https://blazor.syncfusion.com/documentation/sidebar/getting-started).
-- Blog reference: [Replace Default Navigation with Syncfusion Blazor Sidebar](https://www.syncfusion.com/blogs/post/replace-default-navigation-with-syncfusion-blazor-sidebar.aspx) for a detailed walkthrough and implementation guidance.
-  
-
-## License
-
-This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
+* **Documentation**: https://blazor.syncfusion.com/documentation/sidebar/getting-started
+* **Online example**: https://blazor.syncfusion.com/demos/sidebar/default-functionalities?theme=fluent2
+* **Blog reference**: https://www.syncfusion.com/blogs/post/replace-default-navigation-with-syncfusion-blazor-sidebar
